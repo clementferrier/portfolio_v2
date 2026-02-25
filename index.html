@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- Tailwind CSS pour un style moderne et rapide à modifier -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <a href="styles.css"></a>
+</head>
+<body class="bg-white text-black font-sans antialiased">
+
+    <!-- En-tête -->
+    <header class="max-w-4xl mx-auto px-8 pt-32 pb-16">
+        <h1 class="text-5xl font-bold tracking-tight mb-6">Hey, I'm Clément ! I love making cool stuff</h1>
+        <p class="text-2xl text-gray-500 font-light leading-relaxed max-w-2xl">
+            Lycéen passionné par la <span class="text-black">menuiserie</span> et la <span class="text-black">couture</span>. Voici les traces de mes explorations et de mes apprentissages.
+        </p>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-8 pb-32">
+        
+        <!-- Section : Projets Majeurs -->
+        <section class="mb-24">
+            <h2 class="text-sm uppercase tracking-[0.2em] text-gray-400 font-semibold mb-10">Projets Majeurs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <!-- Projet 1 -->
+                <article class="project-card cursor-pointer group" onclick="openModal('Tabouret fleur', 'Menuiserie', 'J\'ai fabriqué ce tabouret en chêne massif. Le défi était de n\'utiliser aucune vis visible, uniquement des assemblages traditionnels.<br><br>Ce projet m\'a pris environ 20 heures de travail. J\'ai commencé par dessiner les plans sur papier avant de dégauchir le bois. L\'étape la plus difficile a été l\'ajustement des tenons et mortaises pour que l\'ensemble soit parfaitement stable sans colle excessive.<br><br>C\'est un objet que j\'utilise tous les jours dans ma chambre désormais.')">
+                    <div class="image-container aspect-[4/3] bg-gray-100 rounded-3xl overflow-hidden mb-6 transition-all duration-500">
+                        <img src="img/photos-tabouret/IMG_6400.webp" alt="Tabouret fleur" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-xl font-semibold">Tabouret fleur</h3>
+                    <p class="text-gray-400 font-light">Menuiserie • 2025</p>
+                </article>
+
+                <!-- Projet 2 -->
+                <article class="project-card cursor-pointer group" onclick="openModal('Sac à dos recyclé', 'Couture', 'Une veste réalisée à partir de vieux jeans récupérés en friperie. L\'idée était de créer un contraste entre les différents délavages du denim.<br><br>J\'ai dû démonter entièrement trois pantalons pour récupérer assez de matière. Les coutures sont renforcées avec du fil de nylon pour assurer une solidité maximale aux emmanchures.')">
+                    <div class="image-container aspect-[4/3] bg-gray-100 rounded-3xl overflow-hidden mb-6 transition-all duration-500">
+                        <img src="img/photos-sac-dos/IMG_6467.webp" alt="Sac à dos recyclé" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-xl font-semibold">Sac à dos recyclé</h3>
+                    <p class="text-gray-400 font-light">Couture • 2025</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Section : Petits Objets -->
+        <section class="mb-24">
+            <h2 class="text-sm uppercase tracking-[0.2em] text-gray-400 font-semibold mb-10">Expérimentations</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                
+                <article class="project-card cursor-pointer group" onclick="openModal('Trousse Doublée', 'Couture', 'Petit exercice rapide pour maîtriser la pose d\'une fermeture éclair et d\'une doublure intérieure.')">
+                    <div class="image-container aspect-square bg-gray-50 rounded-2xl overflow-hidden mb-4 transition-all duration-500">
+                        <img src="img/photos-autres/trousse-ikea.jpeg" alt="Trousse" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-base font-medium">Trousse Doublée</h3>
+                </article>
+
+                <article class="project-card cursor-pointer group" onclick="openModal('Support Téléphone', 'Menuiserie', 'Simple support en chutes de bois noble.')">
+                    <div class="image-container aspect-square bg-gray-50 rounded-2xl overflow-hidden mb-4 transition-all duration-500">
+                        <img src="img/photos-autres/IMG_6435.jpeg" alt="Support" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-base font-medium">Support Téléphone</h3>
+                </article>
+
+                <article class="project-card cursor-pointer group" onclick="openModal('Hangboard', 'menuiserie', 'Travail sur les petites échelles.')">
+                    <div class="image-container aspect-square bg-gray-50 rounded-2xl overflow-hidden mb-4 transition-all duration-500">
+                        <img src="img/photos-autres/hangboard.jpeg" alt="Objet" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-base font-medium">Hangboard</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Section : Skills & Apprentissages -->
+        <section class="bg-gray-50 rounded-[2rem] p-10 md:p-16">
+            <h2 class="text-sm uppercase tracking-[0.2em] text-gray-400 font-semibold mb-8">Skills & Apprentissages</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Ce que je maîtrise</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-black rounded-full mr-3"></span> Menuiserie (Assemblages, Défonceuse)</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-black rounded-full mr-3"></span> Couture (Machine, Patronage simple)</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-black rounded-full mr-3"></span> Bases du HTML / CSS</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">En cours d'apprentissage</h3>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                            <p class="text-sm font-semibold text-gray-400 uppercase tracking-tighter">Lecture actuelle</p>
+                            <p class="text-gray-800">"La Magie du Bois" - Techniques avancées d'ébénisterie.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                            <p class="text-sm font-semibold text-gray-400 uppercase tracking-tighter">Nouvel outil</p>
+                            <p class="text-gray-800">Apprentissage de la modélisation 3D sur Fusion 360.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-4xl mx-auto px-8 py-16 text-center text-gray-300 text-sm">
+        <p>© 2026 • Fait avec passion dans mon atelier</p>
+    </footer>
+
+    <!-- Fenêtre Modale Défilante -->
+    <div id="projectModal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-white/60 backdrop-blur-xl p-4 md:p-10" onclick="closeModal()">
+        
+        <!-- Le cadre de la modale avec max-height et overflow-y -->
+        <div class="bg-white rounded-[2.5rem] w-full max-w-3xl max-h-full shadow-2xl overflow-y-auto custom-scrollbar modal-animate relative" onclick="event.stopPropagation()">
+            
+            <!-- Bouton fermer flottant -->
+            <button onclick="closeModal()" class="sticky top-6 float-right mr-6 z-20 bg-black/5 hover:bg-black/10 text-black rounded-full p-2 transition-all">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+
+            <!-- Contenu de la modale -->
+            <div class="p-8 md:p-16">
+                <div class="mb-10 rounded-[2rem] overflow-hidden bg-gray-100">
+                    <img id="modalImage" src="" class="w-full h-auto max-h-[500px] object-cover">
+                </div>
+                
+                <p id="modalCategory" class="text-xs uppercase tracking-widest text-gray-400 font-bold mb-3"></p>
+                <h2 id="modalTitle" class="text-4xl font-bold mb-8"></h2>
+                
+                <div id="modalDescription" class="text-gray-600 text-xl leading-relaxed font-light space-y-4">
+                    <!-- Le texte sera injecté ici -->
+                </div>
+
+                <!-- Espace supplémentaire en bas pour le confort de lecture -->
+                <div class="h-12"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(title, category, description) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalCategory').textContent = category;
+            
+            // On utilise innerHTML pour pouvoir mettre des balises <br> ou des paragraphes dans le texte
+            document.getElementById('modalDescription').innerHTML = description;
+            
+            // Récupère l'image de la carte parente
+            const clickedImg = event.currentTarget.querySelector('img').src;
+            document.getElementById('modalImage').src = clickedImg;
+
+            document.getElementById('projectModal').classList.remove('hidden');
+            document.body.classList.add('modal-open');
+        }
+
+        function closeModal() {
+            document.getElementById('projectModal').classList.add('hidden');
+            document.body.classList.remove('modal-open');
+        }
+
+        // Fermer avec la touche Echap
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+    </script>
+</body>
+</html>
